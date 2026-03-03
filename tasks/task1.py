@@ -12,6 +12,14 @@
 
 
 def sum_until_negative(numbers: list[int]) -> int:
+    total_sum = 0
+    for number in numbers:
+        if number >= 0:
+            total_sum += number
+        else:
+            break
+    return total_sum
+
     """
     Потрібно порахувати суму чисел у списку ДО першого від’ємного числа.
 

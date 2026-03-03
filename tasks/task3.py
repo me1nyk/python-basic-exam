@@ -12,6 +12,25 @@
 
 
 def analyze_numbers(numbers: list[int]) -> dict:
+    dict = {}
+    count = 0
+    sum = 0
+    even = 0
+    odd = 0
+    for number in numbers:
+        sum += number
+        count += 1
+        if abs(number) % 2 == 0 or number == 0:
+            even += 1
+        else:
+            odd += 1
+    dict['count'] = count
+    dict['sum'] = sum
+    dict['even'] = even
+    dict['odd'] = odd
+    return dict
+
+
     """
     Потрібно проаналізувати список чисел і повернути словник зі статистикою.
 

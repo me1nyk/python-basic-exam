@@ -10,8 +10,20 @@
 - базові методи рядків (split, strip)
 """
 
-
 def parse_numbers(text: str) -> list[int]:
+    List = text.split(',')
+    List1 = []
+    for item in List:
+        if item == ' ':
+            pass
+        else:
+            item = item.strip()
+            if item == '':
+                pass
+            else:
+                List1.append(int(item))
+    return List1
+
     """
     Потрібно перетворити рядок з числами, розділеними комами,
     у список цілих чисел.
