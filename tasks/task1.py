@@ -32,8 +32,15 @@ def sum_until_negative(numbers: list[int]) -> int:
         sum_until_negative([-5, 1, 2]) -> 0
         sum_until_negative([]) -> 0
     """
-    pass
+    """return sum(num if num >= 0 else break for num in numbers if num >= 0)"""
+    result = 0
+    for num in numbers:
+        if num >= 0:
+            result += num
+        else:
+            break
 
+    return result
 
 if __name__ == "__main__":
     print("\n" + "="*60)

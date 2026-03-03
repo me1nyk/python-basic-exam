@@ -42,7 +42,21 @@ def analyze_numbers(numbers: list[int]) -> dict:
         analyze_numbers([0, 0, 0])
         -> {'count': 3, 'sum': 0, 'even': 3, 'odd': 0}
     """
-    pass
+
+    if numbers == []:
+        return  {'count': 0, 'sum': 0, 'even': 0, 'odd': 0}
+    dict_ = {"count": 0, "sum": 0, "even": 0, "odd": 0}
+    for num in numbers:
+        dict_["count"] = (len(numbers))
+        dict_["sum"] = (sum(numbers))
+
+        if num % 2 == 0:
+            dict_["even"] += 1
+        elif num % 2 == 1:
+            dict_["odd"] += 1
+
+    return dict_
+
 
 
 if __name__ == "__main__":

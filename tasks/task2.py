@@ -36,11 +36,28 @@ def parse_numbers(text: str) -> list[int]:
 
     Приклади:
         parse_numbers("1,2,3") -> [1, 2, 3]
-        parse_numbers("1, 2, 3") -> [1, 2, 3]
+        parse_numbers("1", "2", "   3") -> [1, 2, 3]
         parse_numbers("1,  , 3") -> [1, 3]
         parse_numbers("") -> []
     """
-    pass
+    result = text.split(",")
+    print("&&&&&&&", result)
+    result_ = []
+    for num in result:
+
+        print(type(num))
+        if ' ' == num or '' == num:
+            continue
+        a = num.strip()
+
+        if ' ' == a or '' == a:
+            continue
+
+        result_.append(int(a))
+    return result_
+
+
+
 
 
 if __name__ == "__main__":
