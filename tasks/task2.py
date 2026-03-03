@@ -40,7 +40,14 @@ def parse_numbers(text: str) -> list[int]:
         parse_numbers("1,  , 3") -> [1, 3]
         parse_numbers("") -> []
     """
-    pass
+    texts = text.split(",")
+    numbers = []
+    for text in texts:
+        text = text.strip()
+        if text:
+            numbers.append(int(text))
+    return numbers
+
 
 
 if __name__ == "__main__":
