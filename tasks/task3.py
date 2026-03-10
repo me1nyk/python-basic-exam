@@ -42,8 +42,26 @@ def analyze_numbers(numbers: list[int]) -> dict:
         analyze_numbers([0, 0, 0])
         -> {'count': 3, 'sum': 0, 'even': 3, 'odd': 0}
     """
-    pass
+    count = 0
+    total_sum = 0
+    even = 0
+    odd = 0
 
+    for number in numbers:
+        count += 1
+        total_sum += number
+
+        if number % 2 == 0:
+            even += 1
+        else:
+            odd += 1
+
+    return {
+        'count': count,
+        'sum': total_sum,
+        'even': even,
+        'odd': odd
+    }
 
 if __name__ == "__main__":
     print("\n" + "="*60)
